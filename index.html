@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Validator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="validator-app">
+    <header>
+      <h1>Password Validator</h1>
+      <p>Enter a password to see validation rules and strength.</p>
+    </header>
+
+    <main>
+      <div class="input-card">
+        <label for="passwordInput">Password</label>
+        <div class="password-row">
+          <input id="passwordInput" type="password" placeholder="Enter password" />
+          <button id="togglePassword" type="button">Show</button>
+        </div>
+
+        <div class="strength-meter">
+          <span>Password strength:</span>
+          <div class="meter-bar">
+            <div id="strengthBar" class="meter-fill"></div>
+          </div>
+          <span id="strengthText" class="strength-label">None</span>
+        </div>
+
+        <ul class="rules-list">
+          <li id="lengthRule">8-20 characters</li>
+          <li id="uppercaseRule">Uppercase letter</li>
+          <li id="lowercaseRule">Lowercase letter</li>
+          <li id="numberRule">Number</li>
+          <li id="specialRule">Special character (!@#$%^&*)</li>
+        </ul>
+
+        <button id="validateBtn" class="validate-btn">Validate Password</button>
+
+        <div id="messageBox" class="message-box"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
